@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+	<defs>
+		<linearGradient id="plugrinth-bg" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#9b7bff" />
+			<stop offset="1" stop-color="#5b3fd9" />
+		</linearGradient>
+	</defs>
+	<rect width="512" height="512" rx="112" fill="url(#plugrinth-bg)" />
+	<path
+		transform="translate(256 256) scale(0.78) translate(-298 -246)"
+		d="M112 144H224A48 48 0 1 1 288 144H400V256A48 48 0 1 1 400 320V432H112Z"
+		fill="#ffffff"
+		stroke="#ffffff"
+		stroke-width="24"
+		stroke-linejoin="round"
+	/>
+</svg>
