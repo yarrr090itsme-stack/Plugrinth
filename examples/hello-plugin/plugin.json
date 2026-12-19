@@ -1,0 +1,16 @@
+{
+	"id": "hello-plugin",
+	"name": "Hello Plugin",
+	"version": "1.0.0",
+	"author": "Plugrinth",
+	"description": "An example plugin: a sidebar button, its own page and a notification when the game starts.",
+	"entry": "main.js",
+	"permissions": [
+		"ui.sidebar",
+		"ui.pages",
+		"ui.notify",
+		"events.instance",
+		"storage",
+		"instances.read"
+	]
+}
