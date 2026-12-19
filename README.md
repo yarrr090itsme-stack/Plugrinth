@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+	<a href="https://github.com/yarrr090itsme-stack/Plugrinth/releases/latest"><b>Download for Windows</b></a> ·
 	<a href="PLUGINS.md"><b>Plugin guide</b></a> ·
 	<a href="examples/hello-plugin"><b>Example plugin</b></a> ·
 	<a href="#build-instances-with-ai-mcp"><b>Build instances with AI</b></a> ·
@@ -30,6 +31,14 @@ Plugrinth is a desktop launcher for Minecraft: Java Edition. It does everything 
 - **AI assistants (MCP).** Let Claude Code, Codex or another AI assistant search Modrinth and build instances for you. You approve every change in the launcher.
 
 Plugrinth is a fork of the Modrinth App by Rinth, Inc. It is **not** affiliated with or endorsed by Modrinth.
+
+## Download
+
+**Windows:** get `Plugrinth_x.y.z_x64-setup.exe` from the [latest release](https://github.com/yarrr090itsme-stack/Plugrinth/releases/latest) and run it. It installs for your user only, without administrator rights.
+
+The installer isn't code-signed yet, so Windows SmartScreen may say "Windows protected your PC". Click **More info → Run anyway**. There are no automatic updates yet: download new versions from the [Releases](https://github.com/yarrr090itsme-stack/Plugrinth/releases/latest) page.
+
+macOS and Linux builds aren't published yet. You can [build from source](#build-from-source).
 
 ## Plugins
 
@@ -125,7 +134,7 @@ Setup for Codex and other assistants, the list of tools and security notes are i
 
 ## Build from source
 
-There are no ready-made downloads yet, so for now Plugrinth is built from source. You need [Node.js](https://nodejs.org/), [pnpm](https://pnpm.io/), [Rust](https://www.rust-lang.org/tools/install) and the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) for your system.
+To change Plugrinth itself or to run it on macOS or Linux, build it from source. You need [Node.js](https://nodejs.org/), [pnpm](https://pnpm.io/), [Rust](https://www.rust-lang.org/tools/install) and the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) for your system.
 
 ```bash
 git clone https://github.com/yarrr090itsme-stack/Plugrinth.git
@@ -133,6 +142,12 @@ cd Plugrinth
 pnpm install
 cp packages/app-lib/.env.prod packages/app-lib/.env
 pnpm app:dev
+```
+
+To build the Windows installer yourself, run this in `apps/app`. The installer appears in `target/release/bundle/nsis`:
+
+```bash
+pnpm tauri build --bundles nsis
 ```
 
 The launcher code lives in `apps/app` (Tauri shell), `apps/app-frontend` (Vue UI) and `packages/app-lib` (Rust core). The plugin system is in `packages/app-lib/src/api/plugins.rs`, `apps/app/src/api/plugins.rs` and `apps/app-frontend/src/features/plugins`.
