@@ -12,6 +12,7 @@
 <p align="center">
 	<a href="PLUGINS.md"><b>Plugin guide</b></a> ·
 	<a href="examples/hello-plugin"><b>Example plugin</b></a> ·
+	<a href="#build-instances-with-ai-mcp"><b>Build instances with AI</b></a> ·
 	<a href="#make-plugins-with-ai"><b>Make plugins with AI</b></a> ·
 	<a href="#build-from-source"><b>Build from source</b></a>
 </p>
@@ -26,6 +27,7 @@ Plugrinth is a desktop launcher for Minecraft: Java Edition. It does everything 
 - **Plugins.** A plugin is a folder with a `plugin.json` and a `main.js`. Drop it into the plugins folder, click **Reload plugins**, and turn it on.
 - **Permissions.** A plugin only gets the parts of the API it asks for, and you see the list before you turn it on for the first time.
 - **Safe failures.** If a plugin breaks, the launcher keeps working and shows the error on the Plugins page.
+- **AI assistants (MCP).** Let Claude Code, Codex or another AI assistant search Modrinth and build instances for you. You approve every change in the launcher.
 
 Plugrinth is a fork of the Modrinth App by Rinth, Inc. It is **not** affiliated with or endorsed by Modrinth.
 
@@ -94,6 +96,32 @@ You don't have to write the code yourself. AI coding assistants such as [Claude 
 4. Click **Reload plugins** in Plugrinth and turn the plugin on. If it shows an error, paste the error back to the assistant.
 
 See [Make a plugin with an AI assistant](PLUGINS.md#make-a-plugin-with-an-ai-assistant-claude-codex) for a longer prompt template and more ideas.
+
+## Build instances with AI (MCP)
+
+Plugrinth has a built-in [MCP](https://modelcontextprotocol.io) server. Connect an AI assistant to it and just say what you want:
+
+```text
+Make me a Fabric 1.21.4 instance for good performance with Sodium, Lithium and a minimap.
+```
+
+The assistant searches Modrinth, picks versions that fit, and asks Plugrinth to create the instance and install the mods. **Every change opens a dialog in the launcher, and nothing happens until you click Allow.**
+
+<p>
+	<img src="docs/images/mcp-approval.png" alt="An AI assistant asking to install mods" width="45%" />
+	<img src="docs/images/mcp-settings.png" alt="The AI assistants tab in settings" width="53%" />
+</p>
+
+1. Open **Settings → AI assistants** and turn on **Allow AI assistants to connect**.
+2. Copy the command for your assistant from that page. For Claude Code it looks like this:
+
+   ```sh
+   claude mcp add --transport http plugrinth http://127.0.0.1:47123/mcp --header "Authorization: Bearer YOUR_TOKEN"
+   ```
+
+3. Ask for an instance.
+
+Setup for Codex and other assistants, the list of tools and security notes are in **[docs/MCP.md](docs/MCP.md)**.
 
 ## Build from source
 
