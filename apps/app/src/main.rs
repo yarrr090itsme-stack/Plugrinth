@@ -347,6 +347,7 @@ fn main() {
         .plugin(api::friends::init())
         .plugin(api::worlds::init())
         .plugin(api::plugins::init())
+        .plugin(api::mcp::init())
         .manage(PendingUpdateData::default())
         .manage(RestartAfterPendingUpdate::default())
         .invoke_handler(tauri::generate_handler![

@@ -119,6 +119,7 @@ import {
 import SharedInstanceLockNotice from '@/features/instances/SharedInstanceLockNotice.vue'
 import { maxMemoryQueryOptions } from '@/features/java/queries'
 import SharedInstanceModals from '@/features/library/shared-instances/SharedInstanceModals.vue'
+import McpApprovalModal from '@/features/mcp/mcp-approval-modal.vue'
 import { provideMinecraftAccounts } from '@/features/minecraft-accounts/context'
 import PluginNavButtons from '@/features/plugins/plugin-nav-buttons.vue'
 import PluginRuntime from '@/features/plugins/plugin-runtime.vue'
@@ -2053,6 +2054,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 		<InstanceActionModals ref="instanceActionModals" />
 		<SharedInstanceModals ref="sharedInstanceModals" />
 		<PluginRuntime />
+		<McpApprovalModal />
 		<div
 			class="app-grid-navbar bg-bg-raised flex flex-col p-[0.5rem] pt-0 gap-[0.25rem] w-[--left-bar-width]"
 		>

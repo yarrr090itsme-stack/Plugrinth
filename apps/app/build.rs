@@ -500,6 +500,19 @@ fn main() {
                     ),
             )
             .plugin(
+                "mcp",
+                InlinedPlugin::new()
+                    .commands(&[
+                        "mcp_get_status",
+                        "mcp_set_enabled",
+                        "mcp_regenerate_token",
+                        "mcp_answer_approval",
+                    ])
+                    .default_permission(
+                        DefaultPermissionRule::AllowAllCommands,
+                    ),
+            )
+            .plugin(
                 "worlds",
                 InlinedPlugin::new()
                     .commands(&[

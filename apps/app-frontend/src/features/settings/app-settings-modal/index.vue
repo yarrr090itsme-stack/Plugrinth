@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import {
+	BotIcon,
 	CodeIcon,
 	CoffeeIcon,
 	EyeOffIcon,
@@ -35,6 +36,7 @@ import { computed, ref } from 'vue'
 import PlugrinthLogo from '@/app/shell/branding/PlugrinthLogo.vue'
 import { useAppSettings } from '@/composables/use-app-settings.ts'
 import { troubleshootingMessages } from '@/features/debug-info/messages'
+import McpSettings from '@/features/mcp/settings/mcp-settings.vue'
 import PluginsSettings from '@/features/plugins/settings/plugins-settings.vue'
 import PrivacySettings from '@/features/settings/account/privacy-settings.vue'
 import ProfileSettings from '@/features/settings/account/profile-settings.vue'
@@ -224,6 +226,15 @@ const tabs = [
 		category: tabCategories.system,
 		icon: PlugIcon,
 		content: PluginsSettings,
+	},
+	{
+		name: defineMessage({
+			id: 'app.settings.tabs.ai-assistants',
+			defaultMessage: 'AI assistants',
+		}),
+		category: tabCategories.system,
+		icon: BotIcon,
+		content: McpSettings,
 	},
 ]
 

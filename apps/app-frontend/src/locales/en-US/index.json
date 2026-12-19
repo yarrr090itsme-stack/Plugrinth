@@ -1400,6 +1400,84 @@
   "app.library.unpublish-shared-instance.modal.header": {
     "message": "{count, plural, one {Unpublish shared instance} other {Unpublish # shared instances}}"
   },
+  "app.mcp.approval.allow": {
+    "message": "Allow"
+  },
+  "app.mcp.approval.asking": {
+    "message": "{client} is asking:"
+  },
+  "app.mcp.approval.deny": {
+    "message": "Deny"
+  },
+  "app.mcp.approval.header": {
+    "message": "An AI assistant wants to make a change"
+  },
+  "app.mcp.approval.waiting": {
+    "message": "{count, plural, one {# more request is waiting} other {# more requests are waiting}}"
+  },
+  "app.mcp.settings.address": {
+    "message": "Address"
+  },
+  "app.mcp.settings.claude-description": {
+    "message": "Run this command once in a terminal:"
+  },
+  "app.mcp.settings.claude-title": {
+    "message": "Connect Claude Code"
+  },
+  "app.mcp.settings.codex-description": {
+    "message": "Add this to ~/.codex/config.toml:"
+  },
+  "app.mcp.settings.codex-title": {
+    "message": "Connect Codex"
+  },
+  "app.mcp.settings.copied": {
+    "message": "Copied"
+  },
+  "app.mcp.settings.copy": {
+    "message": "Copy"
+  },
+  "app.mcp.settings.description": {
+    "message": "Let AI assistants like Claude Code or Codex search Modrinth, create instances and install mods for you. Plugrinth asks you before every change."
+  },
+  "app.mcp.settings.enable": {
+    "message": "Allow AI assistants to connect"
+  },
+  "app.mcp.settings.enable-description": {
+    "message": "Only programs on this computer that know the token below can connect."
+  },
+  "app.mcp.settings.hide-token": {
+    "message": "Hide"
+  },
+  "app.mcp.settings.new-token": {
+    "message": "New token"
+  },
+  "app.mcp.settings.other-description": {
+    "message": "Use the address above as a \"Streamable HTTP\" MCP server and send the token in the header \"Authorization: Bearer YOUR_TOKEN\"."
+  },
+  "app.mcp.settings.other-title": {
+    "message": "Other assistants"
+  },
+  "app.mcp.settings.running": {
+    "message": "Running. Keep Plugrinth open while the assistant works."
+  },
+  "app.mcp.settings.show-token": {
+    "message": "Show"
+  },
+  "app.mcp.settings.start-error": {
+    "message": "Could not start: {error}"
+  },
+  "app.mcp.settings.title": {
+    "message": "AI assistants (MCP)"
+  },
+  "app.mcp.settings.token": {
+    "message": "Token"
+  },
+  "app.mcp.settings.token-warning": {
+    "message": "The token works like a password. Don’t share it or post it online. If it leaks, make a new one."
+  },
+  "app.mcp.settings.try-it": {
+    "message": "Then ask, for example: \"Make me a Fabric 1.21.4 instance for good performance with Sodium, Lithium and a minimap.\""
+  },
   "app.modal.install-to-play.additional-context": {
     "message": "Additional context"
   },
@@ -3508,6 +3586,9 @@
   },
   "app.settings.synced-options.resource-packs.none-synced-yet": {
     "message": "You haven't synced any resource packs yet"
+  },
+  "app.settings.tabs.ai-assistants": {
+    "message": "AI assistants"
   },
   "app.settings.tabs.appearance": {
     "message": "Appearance"
