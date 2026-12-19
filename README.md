@@ -1,10 +1,117 @@
-# Plugrinth
+<p align="center">
+	<img src="apps/app-frontend/src/assets/plugrinth-icon.svg" alt="Plugrinth logo" width="96" height="96" />
+</p>
 
-Plugrinth is a Minecraft launcher with plugin support. It is a fork of the [Modrinth App](https://github.com/modrinth/code/tree/main/apps/app) by Rinth, Inc., and is not affiliated with or endorsed by Modrinth.
+<h1 align="center">Plugrinth</h1>
 
-- The launcher lives in `apps/app` (Tauri shell), `apps/app-frontend` (Vue UI) and `packages/app-lib` (Rust core).
-- Mods, modpacks and other content are still downloaded from [Modrinth](https://modrinth.com) through its public API.
-- Like the original, the app is licensed under the [GNU GPL v3](apps/app/LICENSE). See [COPYING.md](COPYING.md) for details.
+<p align="center">
+	A Minecraft launcher you can extend with your own plugins.<br />
+	Based on the open-source <a href="https://github.com/modrinth/code/tree/main/apps/app">Modrinth App</a>.
+</p>
+
+<p align="center">
+	<a href="PLUGINS.md"><b>Plugin guide</b></a> ·
+	<a href="examples/hello-plugin"><b>Example plugin</b></a> ·
+	<a href="#make-plugins-with-ai"><b>Make plugins with AI</b></a> ·
+	<a href="#build-from-source"><b>Build from source</b></a>
+</p>
+
+![Plugrinth: browsing modpacks from Modrinth](docs/images/discover.png)
+
+## What is Plugrinth?
+
+Plugrinth is a desktop launcher for Minecraft: Java Edition. It does everything the Modrinth App does, and adds a **plugin system**, so anyone who knows a little JavaScript can add features to the launcher without changing its code.
+
+- **Everything from Modrinth App.** Create instances with Fabric, Forge, Quilt or NeoForge, and install mods, modpacks, resource packs, data packs and shaders straight from [Modrinth](https://modrinth.com).
+- **Plugins.** A plugin is a folder with a `plugin.json` and a `main.js`. Drop it into the plugins folder, click **Reload plugins**, and turn it on.
+- **Permissions.** A plugin only gets the parts of the API it asks for, and you see the list before you turn it on for the first time.
+- **Safe failures.** If a plugin breaks, the launcher keeps working and shows the error on the Plugins page.
+
+Plugrinth is a fork of the Modrinth App by Rinth, Inc. It is **not** affiliated with or endorsed by Modrinth.
+
+## Plugins
+
+Plugins can:
+
+| Feature                       | API                                                                               |
+| ----------------------------- | --------------------------------------------------------------------------------- |
+| Add buttons to the sidebar    | `api.ui.addSidebarButton(name, icon, onClick)`                                    |
+| Add their own pages           | `api.ui.addPage(route, title, render)`                                            |
+| Show notifications            | `api.ui.notify(text)`                                                             |
+| React to the game and to mods | `api.events.on("instance:launch" \| "instance:exit" \| "mod:installed", handler)` |
+| Save their own data           | `api.storage.get(key)`, `api.storage.set(key, value)`                             |
+| Read the list of instances    | `api.instances.list()`                                                            |
+
+<p>
+	<img src="docs/images/plugins-settings.png" alt="The Plugins tab in settings" width="49%" />
+	<img src="docs/images/plugin-page.png" alt="A page added by a plugin, with a notification" width="41%" />
+</p>
+
+### A plugin in 10 lines
+
+`plugins/my-first-plugin/plugin.json`:
+
+```json
+{
+	"id": "my-first-plugin",
+	"name": "My First Plugin",
+	"version": "1.0.0",
+	"author": "Your name",
+	"entry": "main.js",
+	"permissions": ["ui.sidebar", "ui.notify"]
+}
+```
+
+`plugins/my-first-plugin/main.js`:
+
+```js
+export default function activate(api) {
+	api.ui.addSidebarButton('Say hi', 'star', () => {
+		api.ui.notify('Hi from my first plugin!')
+	})
+}
+```
+
+Open **Settings → Plugins → Open plugins folder**, put the folder there, click **Reload plugins** and turn the plugin on. The full guide, with every API function, the permission list and debugging tips, is in **[PLUGINS.md](PLUGINS.md)**.
+
+## Make plugins with AI
+
+You don't have to write the code yourself. AI coding assistants such as [Claude Code](https://claude.com/claude-code) and [OpenAI Codex](https://openai.com/codex/) can write a plugin from a description:
+
+1. Create a folder for your plugin inside the plugins folder and put a copy of [PLUGINS.md](PLUGINS.md) in it.
+2. Start Claude Code (`claude`) or Codex (`codex`) in that folder.
+3. Describe what you want, for example:
+
+   ```text
+   Write a Plugrinth plugin in this folder. Read PLUGINS.md first and use only that API.
+   The plugin id is "play-time". Add a sidebar button with the "clock" icon that opens
+   a page showing how long I played each instance. Count the time between
+   "instance:launch" and "instance:exit", save it with api.storage, and show a
+   notification with the session length when I close the game.
+   Ask only for the permissions you use.
+   ```
+
+4. Click **Reload plugins** in Plugrinth and turn the plugin on. If it shows an error, paste the error back to the assistant.
+
+See [Make a plugin with an AI assistant](PLUGINS.md#make-a-plugin-with-an-ai-assistant-claude-codex) for a longer prompt template and more ideas.
+
+## Build from source
+
+There are no ready-made downloads yet, so for now Plugrinth is built from source. You need [Node.js](https://nodejs.org/), [pnpm](https://pnpm.io/), [Rust](https://www.rust-lang.org/tools/install) and the [Tauri prerequisites](https://v2.tauri.app/start/prerequisites/) for your system.
+
+```bash
+git clone https://github.com/yarrr090itsme-stack/Plugrinth.git
+cd Plugrinth
+pnpm install
+cp packages/app-lib/.env.prod packages/app-lib/.env
+pnpm app:dev
+```
+
+The launcher code lives in `apps/app` (Tauri shell), `apps/app-frontend` (Vue UI) and `packages/app-lib` (Rust core). The plugin system is in `packages/app-lib/src/api/plugins.rs`, `apps/app/src/api/plugins.rs` and `apps/app-frontend/src/features/plugins`.
+
+## License
+
+Like the original, the app is licensed under the [GNU GPL v3](apps/app/LICENSE). See [COPYING.md](COPYING.md) for details. Mods, modpacks and other content are downloaded from [Modrinth](https://modrinth.com) through its public API and belong to their authors.
 
 The rest of this file is the original Modrinth monorepo README.
 
