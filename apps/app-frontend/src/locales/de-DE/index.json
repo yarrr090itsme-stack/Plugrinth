@@ -162,7 +162,7 @@
     "message": "Namensschild ausblenden"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimiere die Modrinth App, wenn Minecraft startet."
+    "message": "Minimiere die Plugrinth, wenn Minecraft startet."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "App minimieren"
@@ -219,7 +219,7 @@
     "message": "Versteckte Instanzen"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Bringe die Modrinth App in den Vordergrund, wenn Minecraft beendet wird."
+    "message": "Bringe die Plugrinth in den Vordergrund, wenn Minecraft beendet wird."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "App neu fokussieren, wenn Minecraft geschlossen wird"
@@ -513,7 +513,7 @@
     "message": "Loslegen"
   },
   "app.hosting.update-required.description": {
-    "message": "Du musst aktualisieren, um Modrinth Hosting durch die Modrinth App zu verwenden"
+    "message": "Du musst aktualisieren, um Modrinth Hosting durch die Plugrinth zu verwenden"
   },
   "app.hosting.update-required.download": {
     "message": "Zum Aktualisieren herunterladen"
@@ -522,7 +522,7 @@
     "message": "Begeisterter Modrinth-Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "Update der Modrinth App erforderlich"
+    "message": "Update der Plugrinth erforderlich"
   },
   "app.install.phase.downloading_content": {
     "message": "Inhalte werden heruntergeladen"
@@ -1701,7 +1701,7 @@
     "message": "Server mit Freunden teilen"
   },
   "app.settings.app-version": {
-    "message": "Modrinth App {version}"
+    "message": "Plugrinth {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "Umgebungsvariablen, die beim Starten einer Instanz gesetzt werden."
@@ -2874,7 +2874,7 @@
     "message": "Auf Standard ändern"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Wo die Modrinth App Instanzen und andere Dateien speichert."
+    "message": "Wo die Plugrinth Instanzen und andere Dateien speichert."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
     "message": "Du kannst die Modrinth-App nicht nutzen, während wir deine Daten verschieben. Das kann eine Weile dauern."
@@ -2940,7 +2940,7 @@
     "message": "Pfad konnte nicht kopiert werden"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Dein App-Verzeichnis wird beim nächsten Start von der Modrinth App nach {path} verschoben."
+    "message": "Dein App-Verzeichnis wird beim nächsten Start von der Plugrinth nach {path} verschoben."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "App-Verzeichnis"
@@ -3675,13 +3675,13 @@
     "message": "Synchronisierte Ressourcenpakete"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} ist bereit. Lade jetzt neu, um zu aktualisieren, oder das Update wird beim Schließen der App automatisch installiert."
+    "message": "Plugrinth v{version} ist bereit. Lade jetzt neu, um zu aktualisieren, oder das Update wird beim Schließen der App automatisch installiert."
   },
   "app.update-popup.body.linux": {
-    "message": "Modrinth App v{version} ist verfügbar. Verwende deinen Paketmanager, um die neuesten Funktionen und Fehlerbehebungen zu installieren!"
+    "message": "Plugrinth v{version} ist verfügbar. Verwende deinen Paketmanager, um die neuesten Funktionen und Fehlerbehebungen zu installieren!"
   },
   "app.update-popup.body.metered": {
-    "message": "Modrinth App v{version} ist jetzt verfügbar! Da du ein getaktetes Netzwerk nutzt, haben wir den Download nicht automatisch gestartet."
+    "message": "Plugrinth v{version} ist jetzt verfügbar! Da du ein getaktetes Netzwerk nutzt, haben wir den Download nicht automatisch gestartet."
   },
   "app.update-popup.changelog": {
     "message": "Änderungen"

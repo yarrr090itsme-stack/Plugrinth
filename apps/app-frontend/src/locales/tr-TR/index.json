@@ -219,7 +219,7 @@
     "message": "Gizli oturumlar"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Minecraft'tan çıkıldığında Modrinth App'i ön plana getirir."
+    "message": "Minecraft'tan çıkıldığında Plugrinth'i ön plana getirir."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Minecraft kapandığında uygulamaya yeniden odaklan"
@@ -513,7 +513,7 @@
     "message": "Hemen Katıl"
   },
   "app.hosting.update-required.description": {
-    "message": "Modrinth Hosting'i Modrinth App'ten kullanmak için güncellemeniz gerekiyor"
+    "message": "Modrinth Hosting'i Plugrinth'ten kullanmak için güncellemeniz gerekiyor"
   },
   "app.hosting.update-required.download": {
     "message": "Güncellemeyi indir"
@@ -522,7 +522,7 @@
     "message": "Heyecanlı Modrinth Botu"
   },
   "app.hosting.update-required.title": {
-    "message": "Modrinth App güncellemesi gerekli"
+    "message": "Plugrinth güncellemesi gerekli"
   },
   "app.install.phase.downloading_content": {
     "message": "İçerik indiriliyor"
@@ -2871,7 +2871,7 @@
     "message": "Varsayılana dön"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Modrinth App'in örnekleri ve diğer dosyaları sakladığı yer."
+    "message": "Plugrinth'in örnekleri ve diğer dosyaları sakladığı yer."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
     "message": "Verilerinizi taşıdığımız sırada Modrinth Uygulaması'nı kullanamayacaksınız. Bu işlem biraz zaman alabilir."
@@ -2937,7 +2937,7 @@
     "message": "Yol kopyalanamadı"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Uygulama dizininiz, Modrinth App bir sonraki açılışında {path} konumuna taşınacaktır."
+    "message": "Uygulama dizininiz, Plugrinth bir sonraki açılışında {path} konumuna taşınacaktır."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "Uygulama dizini"
@@ -3483,13 +3483,13 @@
     "message": "Merhaba Modrinth kullanıcısı!"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} indirildi. Güncellemek için yeniden başlatın veya Modrinth App’i kapattığınızda otomatik olarak güncellenecektir."
+    "message": "Plugrinth v{version} indirildi. Güncellemek için yeniden başlatın veya Plugrinth’i kapattığınızda otomatik olarak güncellenecektir."
   },
   "app.update-popup.body.linux": {
-    "message": "Modrinth App v{version} yayımlandı. En yeni özellikler ve hata düzeltmeleri için paket yöneticin üzerinden güncelle!"
+    "message": "Plugrinth v{version} yayımlandı. En yeni özellikler ve hata düzeltmeleri için paket yöneticin üzerinden güncelle!"
   },
   "app.update-popup.body.metered": {
-    "message": "Modrinth App v{version} mevcut! Kısıtlı bağlantıda olduğunuzdan otomatik olarak indirmedik."
+    "message": "Plugrinth v{version} mevcut! Kısıtlı bağlantıda olduğunuzdan otomatik olarak indirmedik."
   },
   "app.update-popup.changelog": {
     "message": "Yama Notları"

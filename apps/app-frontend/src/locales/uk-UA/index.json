@@ -162,7 +162,7 @@
     "message": "Приховати імʼя над скіном"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Згортати Modrinth App, коли запуститься Minecraft."
+    "message": "Згортати Plugrinth, коли запуститься Minecraft."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Згортати застосунок"
@@ -219,7 +219,7 @@
     "message": "Приховані примірники"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Виводити Modrinth App на передній план, коли Minecraft закривається."
+    "message": "Виводити Plugrinth на передній план, коли Minecraft закривається."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Повернути фокус при закритті Minecraft"
@@ -522,7 +522,7 @@
     "message": "Схвильований бот Modrinth"
   },
   "app.hosting.update-required.title": {
-    "message": "Потрібне оновлення Modrinth App"
+    "message": "Потрібне оновлення Plugrinth"
   },
   "app.install.phase.downloading_content": {
     "message": "Завантаження вмісту"
@@ -1701,7 +1701,7 @@
     "message": "Поділитися серверами з друзями"
   },
   "app.settings.app-version": {
-    "message": "Modrinth App {version}"
+    "message": "Plugrinth {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "Змінні середовища встановлюються, коли примірник запускається."
@@ -2874,10 +2874,10 @@
     "message": "Змінити на усталену"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Де Modrinth App зберігає примірники та інші файли."
+    "message": "Де Plugrinth зберігає примірники та інші файли."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "Ви не зможете користуватися Modrinth App, поки ми переносимо ваші дані. Це може зайняти багато часу."
+    "message": "Ви не зможете користуватися Plugrinth, поки ми переносимо ваші дані. Це може зайняти багато часу."
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "Усі ваші файли буде перенесено"
@@ -2940,7 +2940,7 @@
     "message": "Не вдалося скопіювати шлях"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Ваш каталог застосунку буде перенесено до {path}, коли Modrinth App запуститься."
+    "message": "Ваш каталог застосунку буде перенесено до {path}, коли Plugrinth запуститься."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "Каталог застосунку"
@@ -3675,13 +3675,13 @@
     "message": "Синхронізовані пакети ресурсів"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Завантажено Modrinth App версії {version}. Перезапустіть, щоб оновити, або ж застосунок зробить це самостійно, щойно ви його згорнете."
+    "message": "Завантажено Plugrinth версії {version}. Перезапустіть, щоб оновити, або ж застосунок зробить це самостійно, щойно ви його згорнете."
   },
   "app.update-popup.body.linux": {
-    "message": "Modrinth App v{version} вже доступно. Скористайтеся менеджером пакетів, щоб отримати найновіші функції та виправлення!"
+    "message": "Plugrinth v{version} вже доступно. Скористайтеся менеджером пакетів, щоб отримати найновіші функції та виправлення!"
   },
   "app.update-popup.body.metered": {
-    "message": "Modrinth App v{version} вже доступно! Оскільки ви використовуєте лімітне підключення, ми не завантажили його автоматично."
+    "message": "Plugrinth v{version} вже доступно! Оскільки ви використовуєте лімітне підключення, ми не завантажили його автоматично."
   },
   "app.update-popup.changelog": {
     "message": "Список змін"

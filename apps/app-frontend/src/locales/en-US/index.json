@@ -162,7 +162,7 @@
     "message": "Hide nametag"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "Minimize Modrinth App when Minecraft starts."
+    "message": "Minimize Plugrinth when Minecraft starts."
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "Minimize app"
@@ -219,7 +219,7 @@
     "message": "Hidden instances"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "Bring Modrinth App to the foreground when Minecraft exits."
+    "message": "Bring Plugrinth to the foreground when Minecraft exits."
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "Refocus app when Minecraft closes"
@@ -525,7 +525,7 @@
     "message": "Jump in"
   },
   "app.hosting.update-required.description": {
-    "message": "You need to update to use Modrinth Hosting through the Modrinth App"
+    "message": "You need to update to use Modrinth Hosting through Plugrinth"
   },
   "app.hosting.update-required.download": {
     "message": "Download to update"
@@ -534,7 +534,7 @@
     "message": "Excited Modrinth Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "Modrinth App update required"
+    "message": "Plugrinth update required"
   },
   "app.install.phase.downloading_content": {
     "message": "Downloading content"
@@ -1797,7 +1797,7 @@
     "message": "Share servers with friends"
   },
   "app.settings.app-version": {
-    "message": "Modrinth App {version}"
+    "message": "Plugrinth {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "Environment variables set when launching an instance."
@@ -2970,10 +2970,10 @@
     "message": "Change to default"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Where Modrinth App stores instances and other files."
+    "message": "Where Plugrinth stores instances and other files."
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "You won't be able to use Modrinth App while we move your data. This may take a while."
+    "message": "You won't be able to use Plugrinth while we move your data. This may take a while."
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "All your files will be moved"
@@ -3036,7 +3036,7 @@
     "message": "Failed to copy path"
   },
   "app.settings.resource-management.app-directory.pending": {
-    "message": "Your app directory will move to {path} the next time Modrinth App opens."
+    "message": "Your app directory will move to {path} the next time Plugrinth opens."
   },
   "app.settings.resource-management.app-directory.title": {
     "message": "App directory"
@@ -3777,13 +3777,13 @@
     "message": "Synced resource packs"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} has finished downloading. Reload to update now, or automatically when you close Modrinth App."
+    "message": "Plugrinth v{version} has finished downloading. Reload to update now, or automatically when you close Plugrinth."
   },
   "app.update-popup.body.linux": {
-    "message": "Modrinth App v{version} is available. Use your package manager to update for the latest features and fixes!"
+    "message": "Plugrinth v{version} is available. Use your package manager to update for the latest features and fixes!"
   },
   "app.update-popup.body.metered": {
-    "message": "Modrinth App v{version} is available now! Since you're on a metered network, we didn't automatically download it."
+    "message": "Plugrinth v{version} is available now! Since you're on a metered network, we didn't automatically download it."
   },
   "app.update-popup.changelog": {
     "message": "Changelog"

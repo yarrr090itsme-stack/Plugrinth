@@ -56,10 +56,10 @@
 			}
 		]
 	},
-	"productName": "Modrinth App",
+	"productName": "Plugrinth",
 	"version": "../app-frontend/package.json",
-	"mainBinaryName": "Modrinth App",
-	"identifier": "ModrinthApp",
+	"mainBinaryName": "Plugrinth",
+	"identifier": "Plugrinth",
 	"plugins": {
 		"deep-link": {
 			"desktop": {
@@ -78,7 +78,7 @@
 				"fullscreen": false,
 				"height": 800,
 				"resizable": true,
-				"title": "Modrinth App",
+				"title": "Plugrinth",
 				"label": "main",
 				"width": 1280,
 				"minHeight": 700,

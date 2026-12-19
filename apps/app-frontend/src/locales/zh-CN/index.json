@@ -162,7 +162,7 @@
     "message": "隐藏名牌"
   },
   "app.appearance-settings.minimize-launcher.description": {
-    "message": "当 Minecraft 进程启动时，将 Modrinth App 最小化。"
+    "message": "当 Minecraft 进程启动时，将 Plugrinth 最小化。"
   },
   "app.appearance-settings.minimize-launcher.title": {
     "message": "最小化 App"
@@ -219,7 +219,7 @@
     "message": "隐藏实例"
   },
   "app.behavior-settings.refocus-on-game-close.description": {
-    "message": "当 Minecraft 退出时，将Modrinth App调至前台。"
+    "message": "当 Minecraft 退出时，将Plugrinth调至前台。"
   },
   "app.behavior-settings.refocus-on-game-close.title": {
     "message": "当关闭 Minecraft 时，聚焦于 Modrinth App"
@@ -513,7 +513,7 @@
     "message": "快速开始"
   },
   "app.hosting.update-required.description": {
-    "message": "你需要更新才能通过 Modrinth App 使用 Modrinth Hosting"
+    "message": "你需要更新才能通过 Plugrinth 使用 Modrinth Hosting"
   },
   "app.hosting.update-required.download": {
     "message": "更新升级"
@@ -522,7 +522,7 @@
     "message": "兴奋的 Modrinth Bot"
   },
   "app.hosting.update-required.title": {
-    "message": "需要更新 Modrinth App"
+    "message": "需要更新 Plugrinth"
   },
   "app.install.phase.downloading_content": {
     "message": "正在下载内容"
@@ -1701,7 +1701,7 @@
     "message": "与好友共享服务器"
   },
   "app.settings.app-version": {
-    "message": "Modrinth App {version}"
+    "message": "Plugrinth {version}"
   },
   "app.settings.default-instance-options.environment-variables.description": {
     "message": "启动实例时设置的环境变量。"
@@ -2874,10 +2874,10 @@
     "message": "恢复为默认值"
   },
   "app.settings.resource-management.app-directory.description": {
-    "message": "Modrinth App存储实例和其他文件的地方。"
+    "message": "Plugrinth存储实例和其他文件的地方。"
   },
   "app.settings.resource-management.app-directory.modal.admonition-body": {
-    "message": "当我们移动您的数据时，您将无法使用Modrinth App。这可能需要一段时间。"
+    "message": "当我们移动您的数据时，您将无法使用Plugrinth。这可能需要一段时间。"
   },
   "app.settings.resource-management.app-directory.modal.admonition-header": {
     "message": "您所有的文件都将被移动"
@@ -3675,13 +3675,13 @@
     "message": "同步的资源包"
   },
   "app.update-popup.body.download-complete": {
-    "message": "Modrinth App v{version} 更新已下载完成！立即重启更新，或退出时自动安装。"
+    "message": "Plugrinth v{version} 更新已下载完成！立即重启更新，或退出时自动安装。"
   },
   "app.update-popup.body.linux": {
-    "message": "Modrinth App v{version} 现已发布。请使用你的软件包管理器进行更新，获取最新功能与修复！"
+    "message": "Plugrinth v{version} 现已发布。请使用你的软件包管理器进行更新，获取最新功能与修复！"
   },
   "app.update-popup.body.metered": {
-    "message": "Modrinth App v{version} 现已发布！由于你正在使用按流量计费的网络，该更新未自动下载。"
+    "message": "Plugrinth v{version} 现已发布！由于你正在使用按流量计费的网络，该更新未自动下载。"
   },
   "app.update-popup.changelog": {
     "message": "更新日志"
