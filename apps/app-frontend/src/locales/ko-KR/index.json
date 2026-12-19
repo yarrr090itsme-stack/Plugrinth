@@ -3726,7 +3726,7 @@
     "message": "<shortcut>N</shortcut> 키를 눌러 인스턴스를 빠르게 생성합니다"
   },
   "app.welcome-screen.title": {
-    "message": "Modrinth에 오신 것을 환영합니다"
+    "message": "Plugrinth에 오신 것을 환영합니다"
   },
   "app.world.server-modal.placeholder-address": {
     "message": "example.modrinth.gg"

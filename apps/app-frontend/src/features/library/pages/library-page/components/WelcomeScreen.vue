@@ -3,7 +3,7 @@ import { ImportIcon, PlusIcon } from '@modrinth/assets'
 import { Button, defineMessages, IntlFormatted, useVIntl } from '@modrinth/ui'
 import { useEventListener, useOnline } from '@vueuse/core'
 
-import plugrinthIcon from '@/assets/plugrinth-icon.svg'
+import plugrinthIcon from '@/assets/plugrinth-icon.svg?url'
 import { injectInstanceCreation } from '@/features/instances/instance-creation-context'
 
 const instanceCreation = injectInstanceCreation()
@@ -14,7 +14,7 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	welcomeTitle: {
 		id: 'app.welcome-screen.title',
-		defaultMessage: 'Welcome to Modrinth',
+		defaultMessage: 'Welcome to Plugrinth',
 	},
 	welcomeDescription: {
 		id: 'app.welcome-screen.description',

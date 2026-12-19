@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import plugrinthIcon from '@/assets/plugrinth-icon.svg'
+import plugrinthIcon from '@/assets/plugrinth-icon.svg?url'
 
 withDefaults(defineProps<{ withText?: boolean }>(), { withText: false })
 </script>
