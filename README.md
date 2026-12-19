@@ -108,7 +108,7 @@ Make me a Fabric 1.21.4 instance for good performance with Sodium, Lithium and a
 The assistant searches Modrinth, picks versions that fit, and asks Plugrinth to create the instance and install the mods. **Every change opens a dialog in the launcher, and nothing happens until you click Allow.**
 
 <p>
-	<img src="docs/images/mcp-approval.png" alt="An AI assistant asking to install mods" width="45%" />
+	<img src="docs/images/mcp-approval.png" alt="An AI assistant asking to create an instance" width="45%" />
 	<img src="docs/images/mcp-settings.png" alt="The AI assistants tab in settings" width="53%" />
 </p>
 
