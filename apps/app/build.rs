@@ -485,6 +485,21 @@ fn main() {
                     ),
             )
             .plugin(
+                "plugin-manager",
+                InlinedPlugin::new()
+                    .commands(&[
+                        "plugin_list",
+                        "plugin_folder",
+                        "plugin_set_enabled",
+                        "plugin_read_entry",
+                        "plugin_storage_get",
+                        "plugin_storage_set",
+                    ])
+                    .default_permission(
+                        DefaultPermissionRule::AllowAllCommands,
+                    ),
+            )
+            .plugin(
                 "worlds",
                 InlinedPlugin::new()
                     .commands(&[

@@ -13,6 +13,7 @@ pub mod minecraft_skins;
 pub mod mr_auth;
 pub mod onboarding_checklist;
 pub mod pack;
+pub mod plugins;
 pub mod process;
 pub mod reports;
 pub mod server_address;
