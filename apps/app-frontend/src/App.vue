@@ -120,6 +120,8 @@ import SharedInstanceLockNotice from '@/features/instances/SharedInstanceLockNot
 import { maxMemoryQueryOptions } from '@/features/java/queries'
 import SharedInstanceModals from '@/features/library/shared-instances/SharedInstanceModals.vue'
 import { provideMinecraftAccounts } from '@/features/minecraft-accounts/context'
+import PluginNavButtons from '@/features/plugins/plugin-nav-buttons.vue'
+import PluginRuntime from '@/features/plugins/plugin-runtime.vue'
 import AppSettingsModal from '@/features/settings/app-settings-modal/index.vue'
 import { provideSettingsActions } from '@/features/settings/settings-actions'
 import NewUpdateModal from '@/features/updates/new-update-modal/index.vue'
@@ -2050,6 +2052,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 		<UnknownPackWarningModal ref="unknownPackWarningModal" />
 		<InstanceActionModals ref="instanceActionModals" />
 		<SharedInstanceModals ref="sharedInstanceModals" />
+		<PluginRuntime />
 		<div
 			class="app-grid-navbar bg-bg-raised flex flex-col p-[0.5rem] pt-0 gap-[0.25rem] w-[--left-bar-width]"
 		>
@@ -2107,6 +2110,7 @@ provideAppUpdateDownloadProgress(appUpdateDownload)
 					</NavButton>
 				</QuickInstanceSwitcher>
 			</suspense>
+			<PluginNavButtons />
 			<NavButton
 				v-tooltip.right="formatMessage(commonMessages.settingsLabel)"
 				:to="settingsActions.openSettings"

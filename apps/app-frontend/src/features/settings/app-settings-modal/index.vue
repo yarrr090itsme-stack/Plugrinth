@@ -8,6 +8,7 @@ import {
 	LanguagesIcon,
 	LightBulbIcon,
 	PaintbrushIcon,
+	PlugIcon,
 	RefreshCwIcon,
 	Settings2Icon,
 	ShieldIcon,
@@ -34,6 +35,7 @@ import { computed, ref } from 'vue'
 import PlugrinthLogo from '@/app/shell/branding/PlugrinthLogo.vue'
 import { useAppSettings } from '@/composables/use-app-settings.ts'
 import { troubleshootingMessages } from '@/features/debug-info/messages'
+import PluginsSettings from '@/features/plugins/settings/plugins-settings.vue'
 import PrivacySettings from '@/features/settings/account/privacy-settings.vue'
 import ProfileSettings from '@/features/settings/account/profile-settings.vue'
 import SocialSettings from '@/features/settings/account/social-settings.vue'
@@ -213,6 +215,15 @@ const tabs = [
 		category: tabCategories.system,
 		icon: WrenchIcon,
 		content: TroubleshootingSettings,
+	},
+	{
+		name: defineMessage({
+			id: 'app.settings.tabs.plugins',
+			defaultMessage: 'Plugins',
+		}),
+		category: tabCategories.system,
+		icon: PlugIcon,
+		content: PluginsSettings,
 	},
 ]
 

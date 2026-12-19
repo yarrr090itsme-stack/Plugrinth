@@ -74,6 +74,11 @@ export default new createRouter({
 			component: () => import('@/pages/Screenshots.vue'),
 		},
 		{
+			path: '/plugin/:pluginId/:route',
+			name: 'Plugin page',
+			component: () => import('@/features/plugins/pages/plugin-page.vue'),
+		},
+		{
 			path: '/user/:user/:projectType?',
 			name: 'User',
 			component: () => import('@/pages/User.vue'),

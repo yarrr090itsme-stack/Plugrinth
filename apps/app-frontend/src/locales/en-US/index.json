@@ -1598,6 +1598,99 @@
   "app.notification.warning": {
     "message": "Warning"
   },
+  "app.plugins.page.not-available": {
+    "message": "This page is not available. The plugin that adds it may be turned off or still loading."
+  },
+  "app.plugins.permission.events-instance": {
+    "message": "Know when you start or close the game"
+  },
+  "app.plugins.permission.events-mods": {
+    "message": "Know when content is installed into an instance"
+  },
+  "app.plugins.permission.instances-read": {
+    "message": "See your instances (names, game versions and loaders)"
+  },
+  "app.plugins.permission.storage": {
+    "message": "Save its own settings and data"
+  },
+  "app.plugins.permission.ui-notify": {
+    "message": "Show notifications"
+  },
+  "app.plugins.permission.ui-pages": {
+    "message": "Add its own pages to the app"
+  },
+  "app.plugins.permission.ui-sidebar": {
+    "message": "Add buttons to the sidebar"
+  },
+  "app.plugins.settings.allow": {
+    "message": "Allow and turn on"
+  },
+  "app.plugins.settings.approve-new-title": {
+    "message": "{name} was updated and asks for new permissions:"
+  },
+  "app.plugins.settings.approve-title": {
+    "message": "{name} asks for these permissions:"
+  },
+  "app.plugins.settings.by-author": {
+    "message": "v{version} by {author}"
+  },
+  "app.plugins.settings.cancel": {
+    "message": "Cancel"
+  },
+  "app.plugins.settings.clear-errors": {
+    "message": "Clear errors"
+  },
+  "app.plugins.settings.description": {
+    "message": "Plugins add features to Plugrinth. Put each plugin in its own folder inside the plugins folder, then reload."
+  },
+  "app.plugins.settings.empty": {
+    "message": "No plugins found. Add a plugin folder to the plugins folder and reload."
+  },
+  "app.plugins.settings.errors-title": {
+    "message": "Errors"
+  },
+  "app.plugins.settings.invalid-title": {
+    "message": "This plugin cannot be loaded:"
+  },
+  "app.plugins.settings.list-error": {
+    "message": "Could not read the plugins folder: {error}"
+  },
+  "app.plugins.settings.no-permissions": {
+    "message": "This plugin does not ask for any permissions."
+  },
+  "app.plugins.settings.open-folder": {
+    "message": "Open plugins folder"
+  },
+  "app.plugins.settings.permissions-title": {
+    "message": "Permissions"
+  },
+  "app.plugins.settings.reload": {
+    "message": "Reload plugins"
+  },
+  "app.plugins.settings.status.disabled": {
+    "message": "Off"
+  },
+  "app.plugins.settings.status.failed": {
+    "message": "Failed to start"
+  },
+  "app.plugins.settings.status.invalid": {
+    "message": "Invalid"
+  },
+  "app.plugins.settings.status.loading": {
+    "message": "Loading"
+  },
+  "app.plugins.settings.status.needs-approval": {
+    "message": "Needs approval"
+  },
+  "app.plugins.settings.status.running": {
+    "message": "Running"
+  },
+  "app.plugins.settings.title": {
+    "message": "Plugins"
+  },
+  "app.plugins.settings.warning": {
+    "message": "Plugins run inside the app. Only install plugins from people you trust: permissions limit what the plugin API offers, but cannot fully stop a harmful plugin."
+  },
   "app.project.actions.label": {
     "message": "Project actions"
   },
@@ -3436,6 +3529,9 @@
   },
   "app.settings.tabs.launch-hooks": {
     "message": "Launch hooks"
+  },
+  "app.settings.tabs.plugins": {
+    "message": "Plugins"
   },
   "app.settings.tabs.privacy": {
     "message": "Privacy"
