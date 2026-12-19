@@ -1,7 +1,14 @@
-<picture>
-	<source media="(prefers-color-scheme: light)" srcset=".github/assets/monorepo_cover_light.png">
-	<img alt="Modrinth Monorepo Cover" src=".github/assets/monorepo_cover.png">
-</picture>
+# Plugrinth
+
+Plugrinth is a Minecraft launcher with plugin support. It is a fork of the [Modrinth App](https://github.com/modrinth/code/tree/main/apps/app) by Rinth, Inc., and is not affiliated with or endorsed by Modrinth.
+
+- The launcher lives in `apps/app` (Tauri shell), `apps/app-frontend` (Vue UI) and `packages/app-lib` (Rust core).
+- Mods, modpacks and other content are still downloaded from [Modrinth](https://modrinth.com) through its public API.
+- Like the original, the app is licensed under the [GNU GPL v3](apps/app/LICENSE). See [COPYING.md](COPYING.md) for details.
+
+The rest of this file is the original Modrinth monorepo README.
+
+---
 
 ![Issues](https://img.shields.io/github/issues-raw/Modrinth/code?color=c78aff&label=issues&style=for-the-badge)
 ![Pull Requests](https://img.shields.io/github/issues-pr-raw/Modrinth/code?color=c78aff&label=PRs&style=for-the-badge)

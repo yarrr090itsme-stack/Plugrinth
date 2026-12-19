@@ -1,13 +1,8 @@
-<picture>
-	<source media="(prefers-color-scheme: light)" srcset="../../.github/assets/app_cover_light.png">
-	<img alt="Modrinth App Cover" src="../../.github/assets/app_cover.png">
-</picture>
+## Plugrinth
 
-## Modrinth App
+Plugrinth is a desktop Minecraft launcher with plugin support. It is built with [Tauri](https://tauri.app/) and [Vue](https://vuejs.org/).
 
-The Modrinth App is a desktop application for managing your Minecraft mods. It is built with [Tauri](https://tauri.app/) and [Vue](https://vuejs.org/).
-
-If you're not a developer and you've stumbled upon this repository, you can download the latest release of the app from the [Modrinth website](https://modrinth.com/app).
+Plugrinth is a fork of the [Modrinth App](https://github.com/modrinth/code/tree/main/apps/app) by Rinth, Inc. It is not affiliated with or endorsed by Modrinth. The source code is licensed under the GNU GPL v3, see [LICENSE](./LICENSE) and [COPYING.md](./COPYING.md). This is a modified version: Plugrinth changes started in December 2026 and are listed in this repository's git history.
 
 ## Development
 
