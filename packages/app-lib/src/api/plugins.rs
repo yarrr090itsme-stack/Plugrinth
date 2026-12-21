@@ -36,6 +36,7 @@ pub const KNOWN_PERMISSIONS: &[&str] = &[
     "events.mods",
     "storage",
     "instances.read",
+    "ui.theme",
 ];
 
 const MAX_MANIFEST_BYTES: u64 = 64 * 1024;

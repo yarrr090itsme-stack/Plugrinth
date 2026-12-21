@@ -9,6 +9,7 @@ export type PluginPermission =
 	| 'events.mods'
 	| 'storage'
 	| 'instances.read'
+	| 'ui.theme'
 
 export type PluginEventName = 'instance:launch' | 'instance:exit' | 'mod:installed'
 
@@ -47,6 +48,10 @@ const permissionMessages = defineMessages({
 	'instances.read': {
 		id: 'app.plugins.permission.instances-read',
 		defaultMessage: 'See your instances (names, game versions and loaders)',
+	},
+	'ui.theme': {
+		id: 'app.plugins.permission.ui-theme',
+		defaultMessage: 'Change how the app looks (colors, background and styles)',
 	},
 })
 

@@ -99,6 +99,8 @@ interface EventHandlerEntry {
 const MAX_RUNTIME_ERRORS = 20
 const MAX_SIDEBAR_BUTTONS_PER_PLUGIN = 5
 const MAX_PAGES_PER_PLUGIN = 10
+/** Room for a theme with a background picture inlined as a data: URL. */
+const MAX_STYLE_CHARS = 3_000_000
 const ROUTE_PATTERN = /^[a-z0-9][a-z0-9-]{0,63}$/
 
 export const pluginState = reactive({
@@ -370,6 +372,10 @@ function createPluginApi(entry: PluginEntry, plugin: LoadedPlugin) {
 		return value
 	}
 
+	/** The plugin's own <style> element, made by the first ui.setStyle call. */
+	let styleElement: HTMLStyleElement | null = null
+	let removeStyle: (() => void) | null = null
+
 	const ui = Object.freeze({
 		addSidebarButton(name: string, icon: string | undefined, onClick: () => unknown) {
 			check('ui.sidebar', 'ui.addSidebarButton')
@@ -430,6 +436,31 @@ function createPluginApi(entry: PluginEntry, plugin: LoadedPlugin) {
 			const message = String(text ?? '').slice(0, 500)
 			if (message.trim() === '') throw new TypeError('text must not be empty')
 			services?.notify(manifest.name, message)
+		},
+
+		setStyle(css: string) {
+			check('ui.theme', 'ui.setStyle')
+			if (typeof css !== 'string') throw new TypeError('css must be a string')
+			if (css.length > MAX_STYLE_CHARS) {
+				throw new TypeError(`css must be at most ${MAX_STYLE_CHARS} characters`)
+			}
+			if (!styleElement) {
+				const element = document.createElement('style')
+				element.dataset.plugrinthPlugin = id
+				document.head.appendChild(element)
+				styleElement = element
+				removeStyle = track(() => {
+					element.remove()
+					styleElement = null
+					removeStyle = null
+				})
+			}
+			styleElement.textContent = css
+		},
+
+		clearStyle() {
+			check('ui.theme', 'ui.clearStyle')
+			removeStyle?.()
 		},
 	})
 

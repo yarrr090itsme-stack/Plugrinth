@@ -1700,6 +1700,9 @@
   "app.plugins.permission.ui-sidebar": {
     "message": "Add buttons to the sidebar"
   },
+  "app.plugins.permission.ui-theme": {
+    "message": "Change how the app looks (colors, background and styles)"
+  },
   "app.plugins.settings.allow": {
     "message": "Allow and turn on"
   },
