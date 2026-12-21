@@ -52,10 +52,26 @@ Plugins can:
 | React to the game and to mods | `api.events.on("instance:launch" \| "instance:exit" \| "mod:installed", handler)` |
 | Save their own data           | `api.storage.get(key)`, `api.storage.set(key, value)`                             |
 | Read the list of instances    | `api.instances.list()`                                                            |
+| Change how the app looks      | `api.ui.setStyle(css)`, `api.ui.clearStyle()`                                     |
 
 <p>
 	<img src="docs/images/plugins-settings.png" alt="The Plugins tab in settings" width="49%" />
 	<img src="docs/images/plugin-page.png" alt="A page added by a plugin, with a notification" width="41%" />
+</p>
+
+### Themes: Theme Studio
+
+Plugrinth comes with **Theme Studio**, a built-in plugin that changes how the launcher looks. Turn it on in **Settings → Plugins**, then open **Themes** in the sidebar.
+
+- Styles: **Liquid Glass**, **Neon**, **Soft** and **Pixel** (square and blocky, like the Minecraft menus).
+- Backgrounds: ready-made gradients, Minecraft-like pixel textures, or **your own picture** from the computer, with **blur** and **darken** sliders.
+- Your own **accent color**, **panel color and opacity**, **text color** and **corner rounding**.
+
+Changes show up right away and are saved. Turning the plugin off brings the normal look back.
+
+<p>
+	<img src="docs/images/theme-liquid-glass.png" alt="Plugrinth with the Liquid Glass style" width="49%" />
+	<img src="docs/images/theme-studio.png" alt="The Theme Studio page with styles, backgrounds and colors" width="49%" />
 </p>
 
 ### A plugin in 10 lines
@@ -177,12 +193,12 @@ If you're not a developer and you've stumbled upon this repository, you can acce
 
 This repository contains several projects. For detailed development information, please refer to their respective guides:
 
-| Project       | Directory              | Guide                                                     |
-| ------------- | ---------------------- | --------------------------------------------------------- |
-| Website       | `apps/frontend`        | [Guide](https://docs.modrinth.com/contributing/knossos/)  |
-| App           | `apps/app`             | [Guide](https://docs.modrinth.com/contributing/theseus/)  |
-| API           | `apps/labrinth`        | [Guide](https://docs.modrinth.com/contributing/labrinth/) |
-| Documentation | `apps/docs`            | [Guide](https://docs.modrinth.com/contributing/docs/)     |
+| Project       | Directory       | Guide                                                     |
+| ------------- | --------------- | --------------------------------------------------------- |
+| Website       | `apps/frontend` | [Guide](https://docs.modrinth.com/contributing/knossos/)  |
+| App           | `apps/app`      | [Guide](https://docs.modrinth.com/contributing/theseus/)  |
+| API           | `apps/labrinth` | [Guide](https://docs.modrinth.com/contributing/labrinth/) |
+| Documentation | `apps/docs`     | [Guide](https://docs.modrinth.com/contributing/docs/)     |
 
 Shared libraries live in `packages/`.
 

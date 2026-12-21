@@ -74,6 +74,8 @@ plugins/
 
 Plugrinth reads this folder when it starts and when you click **Reload plugins**. After you change a plugin's files, click **Reload plugins** to load the new version.
 
+Plugins marked **Built-in** ship with Plugrinth. Plugrinth puts them back in the folder if they are missing and replaces them when a Plugrinth update brings a new version. To stop using one, turn it off.
+
 ## plugin.json
 
 | Field         | Required | What it is                                                                                                                |
@@ -115,15 +117,16 @@ Good to know:
 
 A plugin gets only the parts of the API that it lists in `permissions`. Before a plugin is turned on for the first time (and again if it asks for new permissions after an update), Plugrinth shows the user what it asks for.
 
-| Permission        | Gives access to                              | Shown to the user as                                  |
-| ----------------- | -------------------------------------------- | ----------------------------------------------------- |
-| `ui.sidebar`      | `api.ui.addSidebarButton`                    | Add buttons to the sidebar                            |
-| `ui.pages`        | `api.ui.addPage`, `api.ui.openPage`          | Add its own pages to the app                          |
-| `ui.notify`       | `api.ui.notify`                              | Show notifications                                    |
-| `events.instance` | `instance:launch` and `instance:exit` events | Know when you start or close the game                 |
-| `events.mods`     | `mod:installed` event                        | Know when content is installed into an instance       |
-| `storage`         | `api.storage.get`, `api.storage.set`         | Save its own settings and data                        |
-| `instances.read`  | `api.instances.list`                         | See your instances (names, game versions and loaders) |
+| Permission        | Gives access to                              | Shown to the user as                                     |
+| ----------------- | -------------------------------------------- | -------------------------------------------------------- |
+| `ui.sidebar`      | `api.ui.addSidebarButton`                    | Add buttons to the sidebar                               |
+| `ui.pages`        | `api.ui.addPage`, `api.ui.openPage`          | Add its own pages to the app                             |
+| `ui.notify`       | `api.ui.notify`                              | Show notifications                                       |
+| `events.instance` | `instance:launch` and `instance:exit` events | Know when you start or close the game                    |
+| `events.mods`     | `mod:installed` event                        | Know when content is installed into an instance          |
+| `storage`         | `api.storage.get`, `api.storage.set`         | Save its own settings and data                           |
+| `instances.read`  | `api.instances.list`                         | See your instances (names, game versions and loaders)    |
+| `ui.theme`        | `api.ui.setStyle`, `api.ui.clearStyle`       | Change how the app looks (colors, background and styles) |
 
 Ask only for what you use. Users are more likely to trust a plugin with a short list.
 
@@ -203,6 +206,34 @@ Shows a notification in the corner of the app, with your plugin's name as the ti
 ```js
 api.ui.notify('Backup finished!')
 ```
+
+### `api.ui.setStyle(css)` and `api.ui.clearStyle()`
+
+Permission: `ui.theme`
+
+`setStyle` adds your CSS to the app. Each call replaces the CSS from the last call, so build the whole stylesheet every time. `clearStyle` removes it. Plugrinth also removes it when the plugin is turned off. The CSS can be up to 3,000,000 characters, which leaves room for a background picture inlined as a `data:` URL.
+
+Most colors in Plugrinth are CSS variables, so a theme mostly sets those:
+
+| Variable                                                                | What it colors                                |
+| ----------------------------------------------------------------------- | --------------------------------------------- |
+| `--surface-1` to `--surface-5`                                          | Backgrounds, from the darkest to the lightest |
+| `--color-brand`                                                         | The accent color (buttons, links, toggles)    |
+| `--color-text-primary`, `--color-text-default`, `--color-text-tertiary` | Headings, normal text and hints               |
+| `--radius-sm`, `--radius-md`, `--radius-lg`, `--radius-xl`              | Corner rounding                               |
+
+The app's light and dark themes set these variables on `<html>`, so use `:root:root` (it wins over a single `:root`) and `!important`:
+
+```js
+api.ui.setStyle(`
+	:root:root {
+		--color-brand: #ff8c28 !important;
+		--radius-lg: 4px !important;
+	}
+`)
+```
+
+Pictures from the internet are allowed (`https:` URLs), and so are `data:` and `blob:` URLs. Fonts from other sites are blocked, so use fonts that are already on the computer. The built-in [Theme Studio](examples/theme-studio/main.js) plugin is a full example.
 
 ### `api.events.on(event, handler)`
 
