@@ -1712,6 +1712,9 @@
   "app.plugins.settings.approve-title": {
     "message": "{name} asks for these permissions:"
   },
+  "app.plugins.settings.builtin": {
+    "message": "Built-in"
+  },
   "app.plugins.settings.by-author": {
     "message": "v{version} by {author}"
   },

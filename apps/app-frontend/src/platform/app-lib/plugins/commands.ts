@@ -20,6 +20,8 @@ export interface PluginInfo {
 	errors: string[]
 	enabled: boolean
 	granted_permissions: string[]
+	/** Whether the plugin ships with Plugrinth. */
+	builtin: boolean
 }
 
 export function listPlugins(): Promise<PluginInfo[]> {

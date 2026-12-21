@@ -1,0 +1,9 @@
+{
+	"id": "theme-studio",
+	"name": "Theme Studio",
+	"version": "1.0.0",
+	"author": "Plugrinth",
+	"description": "Change how Plugrinth looks: Liquid Glass, Neon, Soft and Pixel styles, your own background picture or a gradient, and your own colors.",
+	"entry": "main.js",
+	"permissions": ["ui.theme", "ui.sidebar", "ui.pages", "storage"]
+}

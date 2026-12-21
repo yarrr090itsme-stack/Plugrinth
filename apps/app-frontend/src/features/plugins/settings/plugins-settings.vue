@@ -61,6 +61,10 @@ const messages = defineMessages({
 		id: 'app.plugins.settings.list-error',
 		defaultMessage: 'Could not read the plugins folder: {error}',
 	},
+	builtin: {
+		id: 'app.plugins.settings.builtin',
+		defaultMessage: 'Built-in',
+	},
 	byAuthor: {
 		id: 'app.plugins.settings.by-author',
 		defaultMessage: 'v{version} by {author}',
@@ -247,6 +251,12 @@ function reload() {
 							}"
 						>
 							{{ formatMessage(statusMessages[plugin.status]) }}
+						</span>
+						<span
+							v-if="plugin.info.builtin"
+							class="rounded-full bg-button-bg px-2 py-0.5 text-xs font-semibold text-secondary"
+						>
+							{{ formatMessage(messages.builtin) }}
 						</span>
 					</div>
 					<span v-if="plugin.info.manifest" class="text-sm text-secondary">

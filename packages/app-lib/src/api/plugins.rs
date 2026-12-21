@@ -39,6 +39,28 @@ pub const KNOWN_PERMISSIONS: &[&str] = &[
     "ui.theme",
 ];
 
+/// A plugin that ships with Plugrinth. It is copied into the plugins folder
+/// when it is missing there, or when the copy there has a different version.
+struct BuiltinPlugin {
+    id: &'static str,
+    /// File names and contents.
+    files: &'static [(&'static str, &'static str)],
+}
+
+const BUILTIN_PLUGINS: &[BuiltinPlugin] = &[BuiltinPlugin {
+    id: "theme-studio",
+    files: &[
+        (
+            MANIFEST_FILE,
+            include_str!("../../../../examples/theme-studio/plugin.json"),
+        ),
+        (
+            "main.js",
+            include_str!("../../../../examples/theme-studio/main.js"),
+        ),
+    ],
+}];
+
 const MAX_MANIFEST_BYTES: u64 = 64 * 1024;
 const MAX_ENTRY_BYTES: u64 = 5 * 1024 * 1024;
 const MAX_STORAGE_BYTES: usize = 1024 * 1024;
@@ -77,6 +99,8 @@ pub struct PluginInfo {
     pub enabled: bool,
     /// Permissions the user approved for this plugin.
     pub granted_permissions: Vec<String>,
+    /// Whether the plugin ships with Plugrinth.
+    pub builtin: bool,
 }
 
 #[derive(Serialize, Deserialize, Default, Debug)]
@@ -109,6 +133,7 @@ async fn settings_dir() -> crate::Result<PathBuf> {
 #[tracing::instrument]
 pub async fn list_plugins() -> crate::Result<Vec<PluginInfo>> {
     let plugins_dir = get_plugins_dir().await?;
+    install_builtin_plugins(&plugins_dir).await;
     let state = read_state(&settings_dir().await?).await;
 
     let mut plugins = Vec::new();
@@ -128,6 +153,7 @@ pub async fn list_plugins() -> crate::Result<Vec<PluginInfo>> {
             .and_then(|m| state.plugins.get(&m.id))
             .cloned()
             .unwrap_or_default();
+        let builtin = BUILTIN_PLUGINS.iter().any(|b| b.id == folder);
 
         plugins.push(PluginInfo {
             folder: folder.to_string(),
@@ -136,11 +162,57 @@ pub async fn list_plugins() -> crate::Result<Vec<PluginInfo>> {
             errors,
             enabled: saved.enabled,
             granted_permissions: saved.granted_permissions,
+            builtin,
         });
     }
 
     plugins.sort_by_key(|plugin| plugin.folder.to_lowercase());
     Ok(plugins)
+}
+
+/// Copies the plugins that ship with Plugrinth into the plugins folder. A
+/// plugin that fails to install is logged and skipped, so the other plugins
+/// still load.
+async fn install_builtin_plugins(plugins_dir: &Path) {
+    for plugin in BUILTIN_PLUGINS {
+        if let Err(e) = install_builtin_plugin(plugins_dir, plugin).await {
+            tracing::warn!(
+                "Could not install the built-in plugin {}: {e}",
+                plugin.id
+            );
+        }
+    }
+}
+
+async fn install_builtin_plugin(
+    plugins_dir: &Path,
+    plugin: &BuiltinPlugin,
+) -> crate::Result<()> {
+    let folder = plugins_dir.join(plugin.id);
+    let installed = match io::read(folder.join(MANIFEST_FILE)).await {
+        Ok(bytes) => serde_json::from_slice::<PluginManifest>(&bytes).ok(),
+        Err(_) => None,
+    };
+    if installed.is_some_and(|m| m.version == builtin_manifest(plugin).version)
+    {
+        return Ok(());
+    }
+
+    io::create_dir_all(&folder).await?;
+    for (name, contents) in plugin.files {
+        io::write(folder.join(name), contents.as_bytes()).await?;
+    }
+    Ok(())
+}
+
+fn builtin_manifest(plugin: &BuiltinPlugin) -> PluginManifest {
+    let (_, json) = plugin
+        .files
+        .iter()
+        .find(|(name, _)| *name == MANIFEST_FILE)
+        .expect("every built-in plugin has a manifest");
+    serde_json::from_str(json)
+        .expect("built-in plugin manifests are valid JSON")
 }
 
 /// Turns a plugin on or off. Turning it on grants every permission its
@@ -513,6 +585,15 @@ mod tests {
             description: String::new(),
             entry: "main.js".to_string(),
             permissions: vec!["ui.notify".to_string()],
+        }
+    }
+
+    #[test]
+    fn builtin_plugins_are_valid() {
+        for plugin in BUILTIN_PLUGINS {
+            let errors =
+                validate_manifest(&builtin_manifest(plugin), plugin.id);
+            assert!(errors.is_empty(), "{}: {errors:?}", plugin.id);
         }
     }
 
